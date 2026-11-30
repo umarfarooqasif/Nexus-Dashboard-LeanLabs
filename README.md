@@ -1,6 +1,6 @@
 # Nexus Dashboard
 
-A web dashboard for GenieACS-managed networks, adapted by Lean Labs from Mostech's GACS Dashboard.
+A web dashboard for GenieACS-managed networks by Lean Labs.
 
 Nexus brings device monitoring, network topology and MikroTik integration into one interface. It also supports optional Telegram notifications.
 
@@ -38,6 +38,6 @@ Based on GACS Dashboard v1.1.0-beta. The screenshots show the inherited interfac
 
 ## License and credits
 
-Originally developed by Mostech, copyright 2025 Mostech. Adapted and presented by Lean Labs / Farooq Industries.
+By Lean Labs (Farooq Industries)
 
 Distributed under the [MIT License](./LICENSE), with original copyright and attribution retained.
