@@ -40,4 +40,3 @@ Based on GACS Dashboard v1.1.0-beta. The screenshots show the inherited interfac
 
 By Lean Labs (Farooq Industries)
 
-Distributed under the [MIT License](./LICENSE), with original copyright and attribution retained.
