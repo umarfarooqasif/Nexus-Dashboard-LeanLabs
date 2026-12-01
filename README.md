@@ -38,5 +38,5 @@ Based on GACS Dashboard v1.1.0-beta. The screenshots show the inherited interfac
 
 ## License and credits
 
-By Lean Labs (Farooq Industries)
+By Lean Labs (Farooq Industries) under MIT license.
 
